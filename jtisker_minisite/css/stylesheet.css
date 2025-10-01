@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- Nav and Footer --- */
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #fcf7ed;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    background-color: #fcf7ed;
+}
+
+nav a {
+    font: 20px 'Nunito Sans', sans-serif;
+    text-decoration: none;
+    color: #333;
+    padding: 0px 15px;
+}
+
+nav a:hover {
+    color: rgba(54, 88, 51, 0.5);
+}
+
+footer {
+    padding: 20px;
+    text-align: left;
+    background-color: #fcf7ed;
+}
+
+footer a {
+    font: 20px 'Nunito Sans', sans-serif;
+    text-decoration: none;
+    color: #364c33;
+}
+
+footer a:hover {
+    color: rgba(54, 88, 51, 0.5);
+}
+
+.contactus {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.contactus p {
+    font: 20px 'Nunito Sans', sans-serif;
+    color: #364c33;
+}
+
+
+/* --- General --- */
+
+
+h1 {
+    font: bold 65px 'Lora', serif;
+    text-align: center;
+    color: #364c33;
+    margin: 10px;
+    padding: 5px;
+}
+
+h2 {
+    font: 25px 'Nunito Sans', sans-serif;
+    text-align: center;
+    color: #364c33;
+    margin: 10px;
+    padding: 5px;
+    background-color: #fcf7ed;
+}
+
+h3 {
+    font: 20px 'Lora', serif;
+    text-align: left;
+    color: #364c33;
+    margin: 10px;
+    padding: 5px;
+}
+
+p {
+    font: 15px 'Nunito Sans', sans-serif;
+    text-align: left;
+    color: #333;
+    margin: 10px;
+    padding: 5px;
+}
+
+/* --- Home Page --- */
+
+.content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin: 20px;
+    padding: 20px;
+    max-width: 70%;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    background-color: #fcf7ed;
+}
+
+.welcome {
+    font: 25px 'Nunito Sans', sans-serif;
+    text-align: left;
+    color: #364c33;
+    margin: 10px;
+    padding: 5px;
+}
+
+
+.homebuttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: left;
+    margin: 0px;
+    padding: 40px 0px 0px 0px;
+}
+
+.homebuttons a {
+    font: 16px Lora, serif;
+    text-decoration: none;
+    text-align: center;
+    color: #fcf7ed;
+    margin: 0 10px;
+    padding: 10px 20px;
+    background-color:#364c33 ;
+    border-radius: 10px;
+}
+
+.homebuttons a:hover {
+    background-color: rgba(54, 88, 51, 0.5);
+}
+
+.homeimage img {
+    width: 100%;
+    height: auto;
+    margin: 0px;
+    padding: 20px;
+}
+
+/* --- About Page --- */
+
+.aboutgallery {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+.aboutpage {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    background-color: #fcf7ed;
+    margin: 20px;
+    padding: 20px;
+}
+
+.aboutbuttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 20px;
+    padding: 20px;
+}
+
+.aboutbuttons a {
+    font: 16px Lora, serif;
+    text-decoration: none;
+    text-align: left;
+    color: #fcf7ed;
+    margin: 0 10px;
+    padding: 10px 20px;
+    background-color:#364c33 ;
+    border-radius: 10px;
+}
+
+.aboutbuttons a:hover {
+    background-color: rgba(54, 88, 51, 0.5);
+}
+
+.aboutimages img {
+    width: auto;
+    height: 190px;
+    margin: 5px;
+    padding: 5px;
+}
+
+
+/* --- Recipe Page --- */
+
+.recipesmain {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin: 10px;
+    padding: 5px;
+}
+
+.brunch, .dinner, .sweets {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin: 10px;
+    padding: 5px;
+}
+
+.B1recipe, .B2recipe, .B3recipe, .D1recipe, .D2recipe, .D3recipe, .S1recipe, .S2recipe, .S3recipe {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    flex: 1;
+    justify-content: center;
+    margin: 10px;
+    padding: 5px;
+    background-color: #9e8d4f76;
+}
+
+.B1recipe a, .D1recipe a, .S1recipe a {
+    text-decoration: none;
+    color: #364c33;
+}
+
+.recipeimages img {
+    width: 100%;
+    height: auto;
+    margin: 10px;
+    padding: 5px;
+    max-width: 90%;
+}
+
+/* --- Recipe Info --- */
+
+.dishimage img {
+    display: block;
+    width: 50%;
+    height: auto;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.prepinfo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+
+.ingredients {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin: 10px 50px;
+    padding: 5px;
+}
+
+ul {
+    font: 16px 'Nunito Sans', sans-serif;
+    list-style-type: none;
+    margin: 10px;
+    padding: 5px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+.instructions {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin: 10px 50px;
+    padding: 5px;
+}
+
+ol {
+    font: 16px 'Nunito Sans', sans-serif;
+    list-style-type: decimal;
+    margin: 10px 25px;
+    padding: 5px;
+}
+
+ol li {
+    margin-bottom: 10px;
+}
